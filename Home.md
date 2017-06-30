@@ -88,3 +88,7 @@ function t = magneticTorque(B, m)
 Earth Magnetic Dipole Moment:
 	
 	|mEarth| ≈ 10^23  A*m²
+
+
+
+http://rogerdudler.github.io/git-guide/
