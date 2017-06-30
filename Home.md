@@ -82,8 +82,7 @@ function t = magneticTorque(B, m)
 |---|---|---|
 | `F_m` | Vector | The force acting on the center of the magnet by the magnetic force of the earth.|
  
- 
- 
+Reference: https://en.wikipedia.org/wiki/Magnetic_moment#Forces_between_two_magnetic_dipoles
  
  
  
