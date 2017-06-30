@@ -16,21 +16,25 @@ function F_G = gravityEarth(r m)
 |Name | Datatype | Description|
 |---|---|---|
 | `F_G` | Vector | The force acting on the object by the gravitation of the earth.|
+
+
+
+## `function B = mFluxDesity(r, m)`
+
+**Parameters:**
+
+|Name | Datatype | Description|
+|---|---|---|
+| `r` | Vector | Vector pointing from the earth’s center to the location.|
+| `m` |Vector | Magnetic dipole momentum of the magnet causing the magnetic field |
  
-function B = mFluxDesity(r, m)
-Parameters:
-r
-Vector
-Vector pointing from the earth’s center to the location
-m
-Vector
-Magnetic dipole momentum of the magnet causing the magnetic field
- 
-Return:
-B
-Vector
-The flux-density at the location caused by the magnet
- 
+**Return:**
+
+|Name | Datatype | Description|
+|---|---|---|
+| `B` | Vector | The flux-density at the location caused by the magnet.|
+
+
 function F_m = magneticForces(r, m, mE)
 Parameters:
 r
