@@ -1,6 +1,9 @@
 # Functions:
  
-### `function F_G = gravityEarth(r m)`
+### 
+```matlab
+function F_G = gravityEarth(r m)
+```
 **Parameters:**
 
 |Name | Datatype | Description|
