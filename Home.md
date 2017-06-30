@@ -83,7 +83,7 @@ function t = magneticTorque(B, m)
  
  
  
-# Random Constants
+# Specific Constants
  
 Earth Magnetic Dipole Moment:
 	
