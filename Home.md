@@ -67,9 +67,7 @@ function F_m = magneticForces(r, m, mE)
  
  
  
-Used Constants
- 
- 
+# Random Constants
  
 Earth Magnetic Dipole Moment:
 	
