@@ -16,6 +16,9 @@ function F_G = gravityEarth(r, m)
 |Name | Datatype | Description|
 |---|---|---|
 | `F_G` | Vector | The force acting on the object by the gravitation of the earth.|
+Reference: https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation#Modern_form
+
+
 
 ## mFluxDesity(r, m)
 ```matlab
@@ -34,7 +37,7 @@ function B = mFluxDesity(r, m)
 |Name | Datatype | Description|
 |---|---|---|
 | `B` | Vector | The flux-density at the location caused by the magnet.|
-
+Reference: https://en.wikipedia.org/wiki/Magnetic_moment#External_magnetic_field_produced_by_a_magnetic_dipole_moment
 
 ## magneticForces(r, m, mE)
 ```matlab
@@ -55,6 +58,7 @@ function F_m = magneticForces(r, m, mE)
 |---|---|---|
 | `F_m` | Vector | The force acting on the center of the magnet by the magnetic force of the earth.|
 
+Reference: https://en.wikipedia.org/wiki/Magnetic_moment#Forces_between_two_magnetic_dipoles
  
  
  
