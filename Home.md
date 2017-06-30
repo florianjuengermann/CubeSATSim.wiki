@@ -100,8 +100,32 @@ Formular:
 
 Reference: https://en.wikipedia.org/wiki/Magnetic_moment#Forces_between_two_magnetic_dipoles
  
+ ## rotateVec(k, v, theta)
+```matlab
+function vRot = rotateVec(k, v, theta)
+```
+
+**Parameters:**
+
+|Name | Datatype | Description|
+|---|---|---|
+| `k` | Unit Vector | Unit Vector describing the rotation axis.|
+| `v` | Vector | Vector to be rotated around `k`. |
+| `theta` | Double| Rotation angle in radiands. |
  
+**Return:**
+
+|Name | Datatype | Description|
+|---|---|---|
+| `vRot ` | Vector | The rotated Vector.|
  
+
+Formular:
+`vRot = v * cos(theta) + cross(k,v) * sin(theta) + k * dot(k,v) * (1 - cos(theta))`
+
+Reference: https://en.wikipedia.org/wiki/Rodrigues%27_rotation_formula
+
+    
  
  
 # Specific Constants
