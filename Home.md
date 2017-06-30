@@ -1,8 +1,8 @@
 # Functions:
  
-## gravityEarth(r m)
+## gravityEarth(r, m)
 ```matlab
-function F_G = gravityEarth(r m)
+function F_G = gravityEarth(r, m)
 ```
 **Parameters:**
 
@@ -17,9 +17,10 @@ function F_G = gravityEarth(r m)
 |---|---|---|
 | `F_G` | Vector | The force acting on the object by the gravitation of the earth.|
 
-
-
-## `function B = mFluxDesity(r, m)`
+## mFluxDesity(r, m)
+```matlab
+function B = mFluxDesity(r, m)
+```
 
 **Parameters:**
 
