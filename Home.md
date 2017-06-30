@@ -36,22 +36,25 @@ function B = mFluxDesity(r, m)
 | `B` | Vector | The flux-density at the location caused by the magnet.|
 
 
+## magneticForces(r, m, mE)
+```matlab
 function F_m = magneticForces(r, m, mE)
-Parameters:
-r
-Vector
-Vector pointing from the earth’s center to the location of the magnet
-m
-Vector
-Magnetic dipole momentum of the magnet which is watched
-mE
-Vector
-Magnetic dipole momentum of the earth
+```
+
+**Parameters:**
+
+|Name | Datatype | Description|
+|---|---|---|
+| `r` | Vector | Vector pointing from the earth’s center to the location of the magnet.|
+| `m` | Vector | Magnetic dipole momentum of the magnet which is watched. |
+| `mE` | Vector | Magnetic dipole momentum of the earth. |
  
-Return:
-F_m
-Vector
-The force acting on the center of the magnet by the magnetic force of the earth.
+**Return:**
+
+|Name | Datatype | Description|
+|---|---|---|
+| `F_m` | Vector | The force acting on the center of the magnet by the magnetic force of the earth.|
+
  
  
  
