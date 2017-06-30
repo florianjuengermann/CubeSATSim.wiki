@@ -17,6 +17,9 @@ function F_G = gravityEarth(r, m)
 |---|---|---|
 | `F_G` | Vector | The force acting on the object by the gravitation of the earth.|
 
+Formular:
+`F = G * m * m_Earth / r^2`
+
 Reference: https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation#Modern_form
 
 
@@ -39,6 +42,9 @@ function B = mFluxDesity(r, m)
 |---|---|---|
 | `B` | Vector | The flux-density at the location caused by the magnet.|
 
+Formular:
+`B = mu_0 / (2 * PI) * ( 3 * r * (m * r) / |r|^5 - m / |r|^3 )`
+
 Reference: https://en.wikipedia.org/wiki/Magnetic_moment#External_magnetic_field_produced_by_a_magnetic_dipole_moment
 
 ## magneticForces(r, m, mE)
@@ -60,6 +66,11 @@ function F_m = magneticForces(r, m, mE)
 |---|---|---|
 | `F_m` | Vector | The force acting on the center of the magnet by the magnetic force of the earth.|
 
+Formular:
+``` 
+rh = r / norm(r);
+F_m = 3 * MU_0 /( 4* pi * (norm(r)^4)) * ( m * dot(mE, rh) + mE * dot(m,r) + rh * dot(m, mE) - 5 * rh * dot(mE, rh) * dot(m, rh))```
+
 Reference: https://en.wikipedia.org/wiki/Magnetic_moment#Forces_between_two_magnetic_dipoles
  
  
@@ -80,8 +91,12 @@ function t = magneticTorque(B, m)
 
 |Name | Datatype | Description|
 |---|---|---|
-| `F_m` | Vector | The force acting on the center of the magnet by the magnetic force of the earth.|
+| `t` | Vector | The torque acting on the the magnet by the magnetic field of the earth.|
  
+
+Formular:
+`t = m x B`
+
 Reference: https://en.wikipedia.org/wiki/Magnetic_moment#Forces_between_two_magnetic_dipoles
  
  
