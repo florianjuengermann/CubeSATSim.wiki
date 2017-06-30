@@ -58,7 +58,23 @@ function F_m = magneticForces(r, m, mE)
  
  
  
+ ## magneticTorque(B, m)
+```matlab
+function t = magneticTorque(B, m)
+```
+
+**Parameters:**
+
+|Name | Datatype | Description|
+|---|---|---|
+| `B` | Vector | Magnetic flux desitiy at the location of the object.|
+| `m` | Vector | Magnetic dipole moment of the magent. |
  
+**Return:**
+
+|Name | Datatype | Description|
+|---|---|---|
+| `F_m` | Vector | The force acting on the center of the magnet by the magnetic force of the earth.|
  
  
  
