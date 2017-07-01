@@ -125,6 +125,61 @@ Formular:
 
 Reference: https://en.wikipedia.org/wiki/Rodrigues%27_rotation_formula
 
+
+
+ ## solenoidDipoleMomentum(I, A)
+```matlab
+function m = solenoidDipoleMomentum(I, A)
+```
+
+**Parameters:**
+
+|Name | Datatype | Description|
+|---|---|---|
+| `I` | Double | Current flowing through coil |
+| `A` | Vector | Vector normal to the cross sectional area defining the magnitude |
+ 
+**Return:**
+
+|Name | Datatype | Description|
+|---|---|---|
+| `m` | Vector | The dipole momentum of the solenoid |
+ 
+
+Formular:
+`m = COIL_TURNS * I * A * MU / MU_0`
+
+Reference: (?)
+
+
+
+ ## magneticTorqueSAT(posSAT, dirSAT, dirNormalSAT, I_1, I_2, I_3)
+```matlab
+function t = magneticTorqueSAT(posSAT, dirSAT, dirNormalSAT, I_1, I_2, I_3)
+```
+
+**Parameters:**
+
+|Name | Datatype | Description|
+|---|---|---|
+| `posSAT` | Vector| Position vector to cubesat |
+| `dirSAT` | Vector | Vector that describes the attitude of the cubesat |
+| `dirNormalSAT` | Vector | Vector that describes the attitude of the cubesat |
+| `I_1` | Double | Current through solenoid 1 |
+| `I_2` | Double | Current through solenoid 2 |
+| `I_3` | Double | Current through solenoid 3 |
+ 
+**Return:**
+
+|Name | Datatype | Description|
+|---|---|---|
+| `t` | Vector | Resulting torque on the cubesat |
+ 
+
+Formular:
+`t = magneticTorque(BSAT, magnetorquer1) + magneticTorque(BSAT, magnetorquer2) + magneticTorque(BSAT, magnetorquer3)`
+
+Reference: see above
     
  
  
