@@ -45,7 +45,7 @@ function B = mFluxDesity(r, m)
 Formular:
 `B = mu_0 / (2 * PI) * ( 3 * r * (m * r) / |r|^5 - m / |r|^3 )`
 
-Reference: https://en.wikipedia.org/wiki/Magnetic_moment#External_magnetic_field_produced_by_a_magnetic_dipole_moment
+Reference: https://en.wikipedia.org/wiki/Magnetic_dipole#External_magnetic_field_produced_by_a_magnetic_dipole_moment
 
 ## magneticForces(r, m, mE)
 ```matlab
