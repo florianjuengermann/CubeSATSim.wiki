@@ -223,7 +223,7 @@ function c = getComponent(v, u)
 
 
 
- ## getDipoleMomentum(B, anglV, J)
+ ## getEstimatedDipoleMomentum(B, anglV, J)
 ```matlab
 function m = getDipoleMomentum(B, anglV, J)
 ```
