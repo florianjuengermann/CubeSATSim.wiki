@@ -180,7 +180,67 @@ Formular:
 `t = magneticTorque(BSAT, magnetorquer1) + magneticTorque(BSAT, magnetorquer2) + magneticTorque(BSAT, magnetorquer3)`
 
 Reference: see above
-    
+
+
+
+ ## getUsablity(v, u)
+```matlab
+function c = getUsablity(v, u)
+```
+
+**Parameters:**
+
+|Name | Datatype | Description|
+|---|---|---|
+| `v` | Vector | Vector to be composed |
+| `u` | Vector | Vector describing the axis |
+ 
+**Return:**
+
+|Name | Datatype | Description|
+|---|---|---|
+| `c` | Scalar with c >= 0 | A measure for the ability to be controlled by the three magnetorquers |
+
+
+
+ ## getComponent(v, u)
+```matlab
+function c = getComponent(v, u)
+```
+
+**Parameters:**
+
+|Name | Datatype | Description|
+|---|---|---|
+| `v` | Vector | Vector to be composed |
+| `u` | Vector | Vector describing the axis |
+ 
+**Return:**
+
+|Name | Datatype | Description|
+|---|---|---|
+| `c` | Scalar | The Component of the vector v along axis-vector u |
+
+
+
+ ## getDipoleMomentum(B, anglV, J)
+```matlab
+function m = getDipoleMomentum(B, anglV, J)
+```
+
+**Parameters:**
+
+|Name | Datatype | Description|
+|---|---|---|
+| `B` | Vector | Vector describing the magnetic flux density at a predefined location |
+| `anglV` | Vector | Vector describing the angular velocity of the cubesat |
+| `J` | Matrix | Matrix-Representation of the satellite's moment of inertia |
+ 
+**Return:**
+
+|Name | Datatype | Description|
+|---|---|---|
+| `m` | Vector| The needed magnetic dipole moment for stabilization |
  
  
 # Specific Constants
