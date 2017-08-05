@@ -150,6 +150,7 @@ Formular:
 `m = COIL_TURNS * I * A * MU / MU_0`
 
 Reference: https://physics.stackexchange.com/questions/174988/magnetic-moment-of-an-iron-core-solenoid
+https://physics.stackexchange.com/questions/301655/dipole-moment-vector-of-solenoid-with-core?noredirect=1&lq=1
 
 
 
