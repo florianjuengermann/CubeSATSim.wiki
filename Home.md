@@ -149,7 +149,7 @@ function m = solenoidDipoleMomentum(I, A)
 Formular:
 `m = COIL_TURNS * I * A * MU / MU_0`
 
-Reference: (?)
+Reference: https://physics.stackexchange.com/questions/174988/magnetic-moment-of-an-iron-core-solenoid
 
 
 
