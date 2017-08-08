@@ -41,17 +41,18 @@ Regarding to its [datasheet](http://www.st.com/content/ccc/resource/technical/do
 
 Assuming that the noise is [white noise](https://en.wikipedia.org/wiki/White_noise), so that it has the same intensity at all possible frequencies(flat power spectral density), the root mean squared value of the noise is:
 
-0.011 deg/s / sqrt(50 Hz) = 1.556 * 10^-3 deg/s^1.5
+`0.011 deg/s / sqrt(50 Hz) = 1.556 * 10^-3 deg/s^1.5`
 
 In order to calculate the variance of the noise, the result must be divided by the minimum output resolution and then squared[1]:
 
-( 1.556 * 10^-3 deg/s^1.5 / 0.0153 deg/s )^2 = 0.0103
+`( 1.556 * 10^-3 deg/s^1.5 / 0.0153 deg/s )^2 = 0.0103`
 
 
-### Raw gyroscope output
+### Simulation results
 ![Raw Gyroscope output](https://raw.githubusercontent.com/ff17x3/CubeSATSim/master/SensorApproximation/results/gyro_output.bmp)
 
-### Integrated gyroscope output
+The noise and offset can quite clearly be seen, but the range-clipping and quantization distortions have little impact, observing with bare eyes.
+
 ![Integrated Gyroscope output](https://raw.githubusercontent.com/ff17x3/CubeSATSim/master/SensorApproximation/results/gyro_integrated.bmp)
 
 As it can be noticed in the second simulation result, the integration acts comparable to a low-pass filter, since it blocks the rather high frequency (compared to the actual signal) components of the noise. 
