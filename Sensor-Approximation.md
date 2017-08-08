@@ -47,13 +47,16 @@ In order to calculate the variance of the noise, the result must be divided by t
 
 ( 1.556 * 10^-3 deg/s^1.5 / 0.0153 deg/s )^2 = 0.0103
 
-The simulation shows:
 
 ### Raw gyroscope output
 ![Raw Gyroscope output](https://raw.githubusercontent.com/ff17x3/CubeSATSim/master/SensorApproximation/results/gyro_output.bmp)
 
 ### Integrated gyroscope output
 ![Integrated Gyroscope output](https://raw.githubusercontent.com/ff17x3/CubeSATSim/master/SensorApproximation/results/gyro_integrated.bmp)
+
+As it can be noticed in the second simulation result, the integration acts comparable to a low-pass filter, since it blocks the rather high frequency (compared to the actual signal) components of the noise. 
+Although the integrated sensor values should oscillate with a mean of zero, they do not do so because of the offset in the angular rate. After just 10s, the integrated error is already located at `offset * time = 25 deg/s * 10s = 250 deg`, which is about `4.363 radians`.
+
 
 # Magnetic field sensor
 A magnetic field sensor is basically a device that is able to characterize the ambient magnetic field's flux density described by a specific direction and magnitude. Whereas the direction can be given in any format, the magnitude is most commonly measured in the _derived_ SI unit [teslas](https://en.wikipedia.org/wiki/Tesla_(unit)).
