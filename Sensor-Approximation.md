@@ -49,7 +49,11 @@ In order to calculate the variance of the noise, the result must be divided by t
 
 The simulation shows:
 
+### Raw gyroscope output
+![Raw Gyroscope output](https://raw.githubusercontent.com/ff17x3/CubeSATSim/master/SensorApproximation/results/gyro_output.bmp)
 
+### Integrated gyroscope output
+![Integrated Gyroscope output](https://raw.githubusercontent.com/ff17x3/CubeSATSim/master/SensorApproximation/results/gyro_integrated.bmp)
 
 # Magnetic field sensor
 A magnetic field sensor is basically a device that is able to characterize the ambient magnetic field's flux density described by a specific direction and magnitude. Whereas the direction can be given in any format, the magnitude is most commonly measured in the _derived_ SI unit [teslas](https://en.wikipedia.org/wiki/Tesla_(unit)).
