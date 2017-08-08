@@ -30,6 +30,33 @@ First, collect n data samples at a known angular velocity. Then calculate the me
 However, an additional sensor(e.g. star sensor) must be available to measure the angular velocity during the calibration.
 In this case, a fusion of both sensor readings could potentially result in more accurate results.
 
+## Example
+To acquire a rough understanding of what we are dealing with, the popular MEMS gyroscope **L3GD20H** from [ST Microelectronics](http://www.st.com/content/st_com/en.html) will be analyzed.
+
+Regarding to its [datasheet](http://www.st.com/content/ccc/resource/technical/document/datasheet/35/b1/e0/39/71/57/43/01/DM00060659.pdf/files/DM00060659.pdf/jcr:content/translations/en.DM00060659.pdf), the following core parameters can be extracted:
+* Measurement range: ±245, ±500 or ±2000 deg/s; We will choose ±500 deg/s for evaluation
+* Offset: ±25 deg/s; We will choose 25 deg/s to simulate the most critical possibility
+* Output resolution: 16 Bit -> Minimum step size: 2 * 500 deg/s / 2^16 = 0.0153 deg/s
+* Rate noise density: 0.011 (deg/s) / sqrt(Hz) at a 50 Hz sample rate
+
+Assuming that the noise is [white noise](https://en.wikipedia.org/wiki/White_noise), so that it has the same intensity at all possible frequencies(flat power spectral density), the root mean squared value of the noise is:
+
+0.011 deg/s / sqrt(50 Hz) = 1.556 * 10^-3 deg/s^1.5
+
+In order to calculate the variance of the noise, the result must be divided by the minimum output resolution and then squared[1]:
+
+( 1.556 * 10^-3 deg/s^1.5 / 0.0153 deg/s )^2 = 0.0103
+
+The simulation shows:
+
+
 
 # Magnetic field sensor
 A magnetic field sensor is basically a device that is able to characterize the ambient magnetic field's flux density described by a specific direction and magnitude. Whereas the direction can be given in any format, the magnitude is most commonly measured in the _derived_ SI unit [teslas](https://en.wikipedia.org/wiki/Tesla_(unit)).
+
+
+
+***
+
+## Resources:
+[1] [https://robotics.stackexchange.com/questions/1449/how-are-units-of-noise-measurement-related-to-units-of-a-sensors-data-measureme/1459#1459](https://robotics.stackexchange.com/questions/1449/how-are-units-of-noise-measurement-related-to-units-of-a-sensors-data-measureme/1459#1459)
